@@ -1,0 +1,163 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+    color: #222;
+}
+
+header {
+    background-color: #d62828;
+    padding: 20px 0;
+    color: white;
+}
+
+    header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+.nav-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+    .nav-right .logo-text {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: white;
+    }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    transition: color 0.3s ease;
+}
+
+    nav a:hover,
+    nav a.active {
+        color: #ffcccb;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+.btn {
+    display: inline-block;
+    background-color: #fff;
+    color: #d62828;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: background 0.3s ease, transform 0.2s ease;
+    font-weight: bold;
+}
+
+    .btn:hover {
+        background-color: #ffcccb;
+        color: #222;
+        transform: translateY(-2px);
+    }
+
+#hero {
+    position: relative;
+    background-image: url('WhatsApp Image 2025-09-01 at 18.33.25_ebbc3ddf.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+    #hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        backdrop-filter: blur(5px);
+        background-color: rgba(0, 0, 0, 0.4);
+    }
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+    .hero-content h2 {
+        font-size: 48px;
+        margin-bottom: 10px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+    .section h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: #d62828;
+    }
+
+    .section p {
+        font-size: 18px;
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+
+.footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 25px 20px;
+    width: 100%;
+    border-top: 1px solid #ccc;
+}

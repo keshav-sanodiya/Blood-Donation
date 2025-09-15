@@ -1,0 +1,48 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Blood Bank </title>
+    <link rel="stylesheet" href="StyleSheet.css" />
+    <asp:ContentPlaceHolder id="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header>
+            <div class="container">
+                <div class="nav-left">
+                    <img src="364-3647802_blood-symbol-png-blood-donation-app-logo.png" alt="Logo" class="logo" />
+                </div>
+                <div class="nav-right">
+                    <h1 class="logo">Blood Bank </h1>
+                    <nav>
+                        <ul>
+                            <li><a href="Home.aspx">Home</a></li>
+
+                            <li><a href="Life_Saving.aspx">Life Saving Contacts</a></li>
+                            <li><a href="Registration.aspx">Registration</a></li>
+                            <li><a href="About_Us.aspx">About Us</a></li>
+                            <li><a href="Contact_Us.aspx">Contact Us</a></li>
+                            <li><a href="Login.aspx" class="btn">Login</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+        </main>
+
+        <div class="footer">
+            <ul>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Our Mission</a></li>
+                <li><a href="#">Feedback</a></li>
+            </ul>
+            <p>© 2025 Blood Bank . All rights reserved.</p>
+        </div>
+    </form>
+</body>
+</html>
